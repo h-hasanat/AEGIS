@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "policy": "r5",
+  "scenarios": {
+    "fire": {
+      "config": {
+        "width": 25,
+        "height": 18,
+        "floors": 2,
+        "people": 1,
+        "primary": 3,
+        "backups": null,
+        "scenario": "Fire",
+        "severity": 1,
+        "speed": 1,
+        "seed": 8,
+        "reserve_energy": 5,
+        "automatic_fleet": false,
+        "rooms_per_robot": 3,
+        "primary_capacity": 90,
+        "reserve_capacity": 40,
+        "switch_threshold": 10,
+        "group_capacity": 2,
+        "rooftop_capacity": 12,
+        "fleet_profile": "teams",
+        "backups_per_floor": 1,
+        "charging_slots": 2,
+        "charging_rate": 4,
+        "charge_resume_percent": 65,
+        "energy_safety_margin": 4,
+        "helicopter_enabled": true,
+        "helicopter_capacity": 5,
+        "helicopter_arrival_ticks": 6,
+        "helicopter_board_ticks": 2,
+        "helicopter_outbound_ticks": 8,
+        "helicopter_delivery_ticks": 2,
+        "helicopter_return_ticks": 6
+      },
+      "victims": [
+        [
+          1,
+          7,
+          20
+        ]
+      ],
+      "horizon": 155,
+      "automatic_building": true
+    },
+    "earthquake": {
+      "config": {
+        "width": 25,
+        "height": 18,
+        "floors": 2,
+        "people": 1,
+        "primary": 3,
+        "backups": null,
+        "scenario": "Earthquake",
+        "severity": 1,
+        "speed": 1,
+        "seed": 8,
+        "reserve_energy": 5,
+        "automatic_fleet": false,
+        "rooms_per_robot": 3,
+        "primary_capacity": 90,
+        "reserve_capacity": 40,
+        "switch_threshold": 10,
+        "group_capacity": 2,
+        "rooftop_capacity": 12,
+        "fleet_profile": "teams",
+        "backups_per_floor": 1,
+        "charging_slots": 2,
+        "charging_rate": 4,
+        "charge_resume_percent": 65,
+        "energy_safety_margin": 4,
+        "helicopter_enabled": true,
+        "helicopter_capacity": 5,
+        "helicopter_arrival_ticks": 6,
+        "helicopter_board_ticks": 2,
+        "helicopter_outbound_ticks": 8,
+        "helicopter_delivery_ticks": 2,
+        "helicopter_return_ticks": 6
+      },
+      "victims": [
+        [
+          1,
+          7,
+          20
+        ]
+      ],
+      "horizon": 155,
+      "automatic_building": true
+    },
+    "flood": {
+      "config": {
+        "width": 25,
+        "height": 18,
+        "floors": 2,
+        "people": 1,
+        "primary": 3,
+        "backups": null,
+        "scenario": "Flood",
+        "severity": 1,
+        "speed": 1,
+        "seed": 8,
+        "reserve_energy": 5,
+        "automatic_fleet": false,
+        "rooms_per_robot": 3,
+        "primary_capacity": 90,
+        "reserve_capacity": 40,
+        "switch_threshold": 10,
+        "group_capacity": 2,
+        "rooftop_capacity": 12,
+        "fleet_profile": "teams",
+        "backups_per_floor": 1,
+        "charging_slots": 2,
+        "charging_rate": 4,
+        "charge_resume_percent": 65,
+        "energy_safety_margin": 4,
+        "helicopter_enabled": true,
+        "helicopter_capacity": 5,
+        "helicopter_arrival_ticks": 6,
+        "helicopter_board_ticks": 2,
+        "helicopter_outbound_ticks": 8,
+        "helicopter_delivery_ticks": 2,
+        "helicopter_return_ticks": 6
+      },
+      "victims": [
+        [
+          1,
+          7,
+          20
+        ]
+      ],
+      "horizon": 155,
+      "automatic_building": true
+    },
+    "flood-five": {
+      "config": {
+        "width": 25,
+        "height": 18,
+        "floors": 2,
+        "people": 5,
+        "primary": 3,
+        "backups": null,
+        "scenario": "Flood",
+        "severity": 1,
+        "speed": 1,
+        "seed": 8,
+        "reserve_energy": 5,
+        "automatic_fleet": false,
+        "rooms_per_robot": 3,
+        "primary_capacity": 90,
+        "reserve_capacity": 40,
+        "switch_threshold": 10,
+        "group_capacity": 2,
+        "rooftop_capacity": 12,
+        "fleet_profile": "teams",
+        "backups_per_floor": 1,
+        "charging_slots": 2,
+        "charging_rate": 4,
+        "charge_resume_percent": 65,
+        "energy_safety_margin": 4,
+        "helicopter_enabled": true,
+        "helicopter_capacity": 5,
+        "helicopter_arrival_ticks": 6,
+        "helicopter_board_ticks": 2,
+        "helicopter_outbound_ticks": 8,
+        "helicopter_delivery_ticks": 2,
+        "helicopter_return_ticks": 6
+      },
+      "victims": [
+        [
+          0,
+          6,
+          12
+        ],
+        [
+          0,
+          7,
+          12
+        ],
+        [
+          0,
+          8,
+          12
+        ],
+        [
+          1,
+          9,
+          3
+        ],
+        [
+          1,
+          9,
+          21
+        ]
+      ],
+      "horizon": 155,
+      "automatic_building": true
+    }
+  }
+}

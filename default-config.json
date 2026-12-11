@@ -1,0 +1,6 @@
+{
+  "application": {"name": "AEGIS", "version": "8.0.0"},
+  "simulation": {"width_cells": 25, "height_cells": 18, "robots": 3, "move_interval_seconds": 0.16},
+  "sensors": {"lidar_rays": 32, "lidar_range_cells": 7},
+  "display": {"width": 1220, "height": 820, "fps": 60}
+}

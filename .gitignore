@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+mission_history/
+*.zip
+!/AEGIS Calculation and Extra Screenshots.zip
